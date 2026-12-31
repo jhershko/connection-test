@@ -1,0 +1,14 @@
+/* Placeholder look only. Not a style choice. */
+body {
+  font-family: "Atkinson Hyperlegible", Verdana, sans-serif;
+  background: #e8edf0;
+  color: #1c2a33;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 12px;
+}
+h1 { font-size: 1.4rem; }
+h2 { font-size: 1rem; }
+canvas { display: block; width: 100%; height: auto; border: 2px solid #1c2a33; }
+#debug p { margin: 4px 0; }
+#error { color: #a11212; font-weight: 700; }

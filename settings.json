@@ -1,0 +1,10 @@
+{
+  "moveSpeed": 180,
+  "sendsPerSecond": 12,
+  "smoothing": 15,
+  "squareSize": 32,
+  "pingEverySeconds": 2,
+  "fieldColor": "#c9d8c5",
+  "playerColors": ["#1f5fa8", "#c2571a", "#2f7d4f", "#8a2f4a"],
+  "tile": { "x": 260, "y": 160, "size": 80, "colors": ["#ffffff", "#e5b526", "#3f9c9a", "#b9423b"] }
+}

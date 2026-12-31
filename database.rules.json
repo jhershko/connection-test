@@ -1,0 +1,24 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "connectiontest": {
+      ".read": true,
+      "tile": {
+        ".write": true,
+        ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 9"
+      },
+      "players": {
+        "$slot": {
+          ".write": "$slot === 'p1' || $slot === 'p2' || $slot === 'p3' || $slot === 'p4'",
+          ".validate": "newData.hasChildren(['session', 'x', 'y'])",
+          "session": { ".validate": "newData.isString() && newData.val().length <= 40" },
+          "x": { ".validate": "newData.isNumber()" },
+          "y": { ".validate": "newData.isNumber()" },
+          "ping": { ".validate": "newData.isNumber()" },
+          "$other": { ".validate": false }
+        }
+      }
+    }
+  }
+}
